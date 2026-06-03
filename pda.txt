@@ -1,0 +1,16 @@
+[SIGMA]
+0
+1
+
+[GAMMA]
+0
+$
+
+[STATES]
+q0, S, F
+q1, F
+
+[TRANSITIONS]
+q0, 0, EPS, q0, 0
+q0, 1, 0, q1, EPS
+q1, 1, 0, q1, EPS

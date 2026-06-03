@@ -1,0 +1,14 @@
+[SIGMA]
+a
+b
+
+[STATES]
+q0, S, F
+q1, F
+q2, F
+
+[TRANSITIONS]
+q0, eps, q1
+q0, eps, q2
+q1, a, q1
+q2, b, q2
